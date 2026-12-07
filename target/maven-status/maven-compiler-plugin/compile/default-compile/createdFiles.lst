@@ -1,0 +1,10 @@
+org/uob/a1/gameobjects/Player.class
+org/uob/a1/gameobjects/Room.class
+org/uob/a1/parser/Parser.class
+org/uob/a1/gameobjects/Item.class
+org/uob/a1/gameobjects/Npc.class
+org/uob/a1/gameobjects/Score.class
+org/uob/a1/Main.class
+org/uob/a1/gameobjects/Draw.class
+org/uob/a1/gameobjects/Exit.class
+org/uob/a1/gameobjects/Map.class

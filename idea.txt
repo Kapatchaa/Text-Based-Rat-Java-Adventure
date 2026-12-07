@@ -1,0 +1,27 @@
+Hello! Here is my super awesome idea.
+
+I've been thinking a long time about thing and I think I want to do something to do with rats in the sewers.
+
+The player is a rat and the NPC in front of the locked area is the king rat who is guarding his collection of rare cheese.
+
+When we get to the simulation machines, I would want the player to try to make a better cheese to trade with the rat king for his collection.
+
+Rats are cool.
+
+Ok bye...
+
+UPDATED SUPER AWESOME IDEA HELL YEAH
+
+ok ive finished the build and while i was doing the items i wanted to do this:
+
+i want to add a class called draw. Bascially i want the player to be able to write draw (or automatically (havent decided yet i think auto is better)) to (using character art that ill make) draw the location of the area as a string and send it to the player (first a routine that sends a bunch of white space so it isnt overwhelming) 
+
+and the reason it has to be one item, rats arent very strong so they can only hold on cheese 
+
+also the rats wife is in the locked cage and the player is trying to save them. once saved the wife says do you want to here a joke: the joke is (tba) 
+but the key is theres no punchline shock horror what will the player do now
+well the player can go get a moldy cheese item and give it to wife to here the punchline and thats the end of the game.
+
+this is a game
+
+ok bye.. again..
